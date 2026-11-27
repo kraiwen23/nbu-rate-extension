@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><title>Курс НБУ</title>
+<style>
+body{font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;width:320px;margin:0;padding:12px;color:#1b1f24;background:#fff}
+h1{font-size:15px;margin:0 0 2px}.muted{color:#667;font-size:12px}
+table{width:100%;border-collapse:collapse;margin:8px 0}td{padding:5px 2px;border-bottom:1px solid #eef}
+td.r{text-align:right;font-variant-numeric:tabular-nums}.up{color:#c62828}.dn{color:#2e7d32}
+tr.sel td{background:#eef4ff}tr{cursor:pointer}
+.conv{display:flex;gap:6px;align-items:center;margin:8px 0}input,select{font:inherit;padding:4px;border:1px solid #ccd;border-radius:6px}
+input{width:110px}#res{font-weight:600;margin-top:2px}
+.links a{display:block;color:#0057b7;text-decoration:none;padding:3px 0}.links a:hover{text-decoration:underline}
+</style></head><body>
+<h1>Офіційний курс НБУ</h1>
+<div class="muted" id="date">Завантаження…</div>
+<table id="tbl"></table>
+<div class="muted">Натисніть на валюту, щоб показувати її на значку.</div>
+<div class="conv"><input id="amt" type="number" min="0" step="any" value="100"><select id="cc"></select><button id="sw" title="Поміняти напрямок">⇄</button></div>
+<div id="res"></div>
+<hr style="border:0;border-top:1px solid #eef;margin:10px 0">
+<div class="links">
+<a href="https://ua-fop-calc.pages.dev/kurs-valyut/?ref=ext" target="_blank">Курс валют НБУ: історія за 30 днів →</a>
+<a href="https://ua-fop-calc.pages.dev/zarplata/?ref=ext" target="_blank">Зарплата на руки: калькулятор 2026 →</a>
+<a href="https://ua-fop-calc.pages.dev/?ref=ext" target="_blank">Калькулятор податків ФОП (ЄП, ЄСВ) →</a>
+<a href="https://ua-fop-calc.pages.dev/rozmytnennia-posylky/?ref=ext" target="_blank">Розмитнення посилок: ліміт 150 € →</a>
+</div>
+<div class="muted" style="margin-top:6px">Дані: bank.gov.ua. Курс НБУ є довідковим; курс у банку відрізняється.</div>
+<script src="nbu.js"></script><script src="popup.js"></script>
+</body></html>
