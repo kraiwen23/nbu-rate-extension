@@ -1,0 +1,25 @@
+{
+ "name": {
+  "uk": "Курс гривні НБУ — конвертер валют",
+  "en-US": "Hryvnia Exchange Rate (NBU) — UAH Converter"
+ },
+ "summary": {
+  "uk": "Офіційний курс НБУ на значку браузера: долар, євро, злотий, зміна за день і конвертер у гривні. Без реєстрації.",
+  "en-US": "Official National Bank of Ukraine rate in your toolbar: USD, EUR, PLN to UAH, daily change and a hryvnia converter."
+ },
+ "description": {
+  "uk": "Курс долара НБУ завжди перед очима — прямо на значку в панелі браузера.\n\nМожливості:\n• Офіційний курс НБУ на значку (долар, євро, злотий, фунт, франк, крона — оберіть будь-яку)\n• Зміна курсу порівняно з попереднім днем (▲/▼)\n• Конвертер: валюта → гривня і гривня → валюта, понад 40 валют\n• Оновлення щогодини, дані напряму з bank.gov.ua\n• Без реєстрації, без реклами, без стеження\n\nУ вікні розширення — посилання на безкоштовні калькулятори: зарплата на руки, податки ФОП, розмитнення посилок, історія курсу.\n\nКурс НБУ є довідковим; курс купівлі/продажу в банках відрізняється.",
+  "en-US": "The official National Bank of Ukraine (NBU) exchange rate right on your toolbar badge.\n\n• USD, EUR, PLN, GBP, CHF, CZK to UAH — pick the one shown on the badge\n• Daily change vs the previous day\n• Converter for 40+ currencies, both directions\n• Hourly updates straight from bank.gov.ua\n• No account, no ads, no tracking\n\nThe popup links to free Ukrainian salary and tax calculators."
+ },
+ "categories": [
+  "alerts-updates"
+ ],
+ "homepage": {
+  "uk": "https://ua-fop-calc.pages.dev/kurs-valyut/",
+  "en-US": "https://ua-fop-calc.pages.dev/kurs-valyut/"
+ },
+ "support_url": {
+  "uk": "https://github.com/kraiwen23/ukraine-tax-indicators/issues",
+  "en-US": "https://github.com/kraiwen23/ukraine-tax-indicators/issues"
+ }
+}
