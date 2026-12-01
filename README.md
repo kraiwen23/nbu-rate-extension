@@ -3,7 +3,7 @@
 Офіційний курс Національного банку України прямо на значку браузера: долар, євро, злотий, фунт, франк, крона.
 Зміна за день (▲/▼) і конвертер валюта ↔ гривня для 40+ валют. Без реєстрації, без реклами, без стеження.
 
-**Firefox Add-ons:** https://addons.mozilla.org/firefox/addon/hryvnia-exchange-rate-nbu-uah-/
+**Встановити з Firefox Add-ons (схвалено Mozilla 01.12.2026):** https://addons.mozilla.org/firefox/addon/hryvnia-exchange-rate-nbu-uah-/
 
 ## Як працює
 - Дані — публічний API НБУ `bank.gov.ua/NBUStatService/v1/statdirectory/exchange` (оновлення щогодини).
@@ -16,10 +16,10 @@ python3 build.py   # іконки + dist/nbu-rate-<version>.zip
 ```
 
 ## Корисні калькулятори
-- [Курс валют НБУ: історія за 30 днів](https://ua-fop-calc.pages.dev/kurs-valyut/)
-- [Зарплата на руки 2026](https://ua-fop-calc.pages.dev/zarplata/)
-- [Калькулятор податків ФОП: єдиний податок і ЄСВ](https://ua-fop-calc.pages.dev/)
-- [Розмитнення посилок: ліміт 150 €](https://ua-fop-calc.pages.dev/rozmytnennia-posylky/)
+- [Курс валют НБУ: історія за 30 днів](https://podatkyua.com/kurs-valyut/)
+- [Зарплата на руки 2026](https://podatkyua.com/zarplata/)
+- [Калькулятор податків ФОП: єдиний податок і ЄСВ](https://podatkyua.com/)
+- [Розмитнення посилок: ліміт 150 €](https://podatkyua.com/rozmytnennia-posylky/)
 - Відкриті дані податкових показників: [ukraine-tax-indicators](https://github.com/kraiwen23/ukraine-tax-indicators)
 
 ---
